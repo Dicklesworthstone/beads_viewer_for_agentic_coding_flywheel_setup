@@ -1,58 +1,33 @@
-# Agent Flywheel Beads Viewer
+# Beads for the Agentic Coding Flywheel Setup
 
 ## 🔗 [View Live Dashboard](https://Dicklesworthstone.github.io/beads_viewer_for_agentic_coding_flywheel_setup/)
 
 ## 📊 Executive Summary
 
-**3** total issues | **0%** complete | **3** ready to work | **0** blocked
+**1420** total issues | **100%** complete | **5** ready to work | **1** blocked
 
-## 🎯 Top Priorities
+## ⚠️ Alerts
 
-The graph analysis identified these as the highest-impact items to work on:
-
-### 1. Test Issue 1
-**ID:** `issue-1` | **Impact Score:** 0.15
-
-**Why this matters:**
-- ✅ Currently unclaimed - available for work
-- 🚨 High priority (P1) - prioritize this work
-
-### 2. Test Issue 2
-**ID:** `issue-2` | **Impact Score:** 0.13
-
-**Why this matters:**
-- ✅ Currently unclaimed - available for work
-
-### 3. Test Issue 3
-**ID:** `issue-3` | **Impact Score:** 0.09
-
-**Why this matters:**
-- 🚧 In progress - already being worked
+- 🟡 **stale**: 1 issue(s) inactive >14 days (stalest: bd-1khza at 40d)
+- 🟡 **abandoned_claim**: 2 in-progress issue(s) have no updates for >14 days (first: bd-1khza)
+- 🔴 **stale_issue**: Issue bd-v01t9 inactive for 21 days
+- 🔴 **stale_issue**: Issue bd-xpgkv inactive for 36 days
+- 🔴 **stale_issue**: Issue bd-1khza inactive for 41 days
+- 🟡 **priority_mismatch**: bd-xpgkv is P3 but graph impact suggests P2 (confidence 0.90)
 
 ## 📈 Graph Analysis
 
-- **Dependency Density:** 0.000 (🟢 Healthy) — Issues are well-isolated and can be parallelized
-- **Graph Size:** 3 issues with 0 dependencies
-
-## 🏃 Quick Wins
-
-Low-effort items that clear the path forward:
-
-- **issue-1**: Test Issue 1
-  - *Low complexity, high priority*
-- **issue-2**: Test Issue 2
-  - *Low complexity*
-- **issue-3**: Test Issue 3
-  - *Low complexity*
+- **Dependency Density:** 0.001 (🟢 Healthy) — Issues are well-isolated and can be parallelized
+- **Graph Size:** 1420 issues with 1047 dependencies
+- **Cycles:** None detected ✓
 
 ## 📋 Status Summary
 
-**By Priority:** P1: 1 | P2: 1 | P3: 1
+**By Priority:** P0: 37 | P1: 561 | P2: 652 | P3: 159 | P4: 11
 
-**By Type:** task: 3
+**By Type:** bug: 276 | chore: 11 | epic: 56 | feature: 166 | subtask: 7 | task: 904
 
 ---
 
-*Generated Jan 5, 2026 at 10:08 PM EST by [bv](https://github.com/Dicklesworthstone/beads_viewer)*
+*Generated Dec 2, 2026 at 4:28 PM UTC by [bv](https://github.com/Dicklesworthstone/beads_viewer)*
 
-**[Open Interactive Dashboard](https://Dicklesworthstone.github.io/beads_viewer_for_agentic_coding_flywheel_setup/)** for full details, dependency graph, search, and time-travel.

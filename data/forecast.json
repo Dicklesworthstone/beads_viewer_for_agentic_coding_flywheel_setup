@@ -1,0 +1,172 @@
+{
+  "authority_hash": "3c427bf437beb8ba71c2a912f8863f353e0b3686b53200679736f715edaf18d8",
+  "data_hash": "a04c274a96582ed5a2c22bef5cbb3506590fd3d0a3b696a610b98e52a7a126b1",
+  "generated_at": "2026-12-02T16:27:51Z",
+  "global_capacity": {
+    "open_count": 7,
+    "total_minutes": 1035,
+    "critical_path_minutes": 211,
+    "parallelizable_pct": 79.61352657004831,
+    "velocity_minutes_per_day": 65.4,
+    "days_1_agent": 15.825688073394494,
+    "days_2_agents_min": 7.912844036697247,
+    "days_2_agents_max": 9.525993883792047,
+    "days_4_agents_min": 3.9564220183486234,
+    "days_4_agents_max": 6.376146788990825,
+    "critical_path_ids": [
+      "bd-cxa0s"
+    ]
+  },
+  "output_format": "json",
+  "priority_recommendations": [
+    {
+      "issue_id": "bd-v01t9",
+      "title": "Preserve module selection through guided setup and maintenance",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 2,
+      "impact_score": 0.4251024625898415,
+      "confidence": 0.8999999999999999,
+      "reasoning": [
+        "High centrality in dependency graph",
+        "Stale for 20+ days",
+        "aging (21 days)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "bd-xpgkv",
+      "title": "review leftovers: swarm packet redaction, info.sh probes, dashboard --public notice, monitor alerting, E2E gaps, atomic generate, newproj set -e, README stack tables",
+      "labels": [],
+      "current_priority": 3,
+      "suggested_priority": 2,
+      "impact_score": 0.4150303946904644,
+      "confidence": 0.8999999999999999,
+      "reasoning": [
+        "High centrality in dependency graph",
+        "Stale for 30+ days",
+        "aging (101 days)"
+      ],
+      "direction": "increase",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "bd-wo95j",
+      "title": "Fresh-eyes cloud review: bound probes, preserve instructions and report actual installs",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 2,
+      "impact_score": 0.41709824632708226,
+      "confidence": 0.8,
+      "reasoning": [
+        "High centrality in dependency graph",
+        "aging (55 days)",
+        "Zero slack on critical chain"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "bd-1khza",
+      "title": "Verify cloud-hosted acceptance and production web build",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 2,
+      "impact_score": 0.4535955789431531,
+      "confidence": 0.7,
+      "reasoning": [
+        "High centrality in dependency graph",
+        "Stale for 30+ days",
+        "aging (55 days)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "bd-y9p0y",
+      "title": "Make agent readiness honor saved safety and module policy without mutations",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 2,
+      "impact_score": 0.35661600820270645,
+      "confidence": 0.7,
+      "reasoning": [
+        "High centrality in dependency graph",
+        "Zero slack on critical chain"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    }
+  ],
+  "scope_hash": "9e94935032417acc06ad8d841d6aa179ef58cc33005861a78f47bb2d7e60023f",
+  "source_authority": {
+    "state": "complete",
+    "claim_safe": true,
+    "readiness": "proven",
+    "loaded": 1,
+    "failed": 0,
+    "disabled": 0,
+    "valid": 1420,
+    "errors": 0,
+    "skipped": 0,
+    "read_errors": 0,
+    "visible": 1420,
+    "tombstones": 0,
+    "warning_count": 0,
+    "sources": [
+      {
+        "source_path": "/Users/jemanuel/projects/agentic_coding_flywheel_setup/.beads/beads.db",
+        "source_kind": "sqlite",
+        "status": "loaded",
+        "data_hash": "a04c274a96582ed5a2c22bef5cbb3506590fd3d0a3b696a610b98e52a7a126b1",
+        "valid": 1420,
+        "errors": 0,
+        "skipped": 0,
+        "read_errors": 0,
+        "visible": 1420,
+        "tombstones": 0,
+        "stale": false,
+        "warning_count": 0
+      }
+    ]
+  },
+  "source_kind": "sqlite",
+  "source_path": "/Users/jemanuel/projects/agentic_coding_flywheel_setup/.beads/beads.db",
+  "version": "v0.29.1"
+}

@@ -1,7 +1,50 @@
 {
-  "version": "1.0.0",
-  "generated_at": "2026-01-06T03:08:33.649395Z",
-  "issue_count": 3,
-  "dependency_count": 0,
-  "title": "Agent Flywheel Beads Viewer"
+  "authority_hash": "3c427bf437beb8ba71c2a912f8863f353e0b3686b53200679736f715edaf18d8",
+  "data_hash": "a04c274a96582ed5a2c22bef5cbb3506590fd3d0a3b696a610b98e52a7a126b1",
+  "dependency_count": 1436,
+  "generated_at": "2026-12-02T16:27:45.334668Z",
+  "git_commit": "9c0190587f4ac131e6dab80ab27f050f4806f879",
+  "has_forecast": true,
+  "has_history": true,
+  "has_hybrid_wasm": false,
+  "has_labels": true,
+  "has_suggestions": true,
+  "issue_count": 1420,
+  "output_format": "json",
+  "scope_hash": "9e94935032417acc06ad8d841d6aa179ef58cc33005861a78f47bb2d7e60023f",
+  "source_authority": {
+    "state": "complete",
+    "claim_safe": true,
+    "readiness": "proven",
+    "loaded": 1,
+    "failed": 0,
+    "disabled": 0,
+    "valid": 1420,
+    "errors": 0,
+    "skipped": 0,
+    "read_errors": 0,
+    "visible": 1420,
+    "tombstones": 0,
+    "warning_count": 0,
+    "sources": [
+      {
+        "source_path": "/Users/jemanuel/projects/agentic_coding_flywheel_setup/.beads/beads.db",
+        "source_kind": "sqlite",
+        "status": "loaded",
+        "data_hash": "a04c274a96582ed5a2c22bef5cbb3506590fd3d0a3b696a610b98e52a7a126b1",
+        "valid": 1420,
+        "errors": 0,
+        "skipped": 0,
+        "read_errors": 0,
+        "visible": 1420,
+        "tombstones": 0,
+        "stale": false,
+        "warning_count": 0
+      }
+    ]
+  },
+  "source_kind": "sqlite",
+  "source_path": "/Users/jemanuel/projects/agentic_coding_flywheel_setup/.beads/beads.db",
+  "title": "Beads for the Agentic Coding Flywheel Setup",
+  "version": "v0.29.1"
 }

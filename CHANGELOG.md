@@ -10,6 +10,10 @@ This project is a GitHub Pages-hosted, fully offline-capable single-page applica
 
 ---
 
+## 2026-12-02: Republished from ACFS's real Beads data
+
+The dashboard previously held three placeholder "Test Issue" entries. It is now exported by `bv --export-pages` (v0.29.1) from the project's own `.beads/issues.jsonl` (1,420 issues), with git history, forecasts, labels and suggestions.
+
 ## 2026-02-21 — License Restriction and Social Preview
 
 ### License updated to MIT with OpenAI/Anthropic Rider
